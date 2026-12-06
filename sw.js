@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cemig-dash-v1796558752';
+const CACHE_NAME = 'cemig-dash-v1796558764';
 const ASSETS = [
   './',
   './index.html',
